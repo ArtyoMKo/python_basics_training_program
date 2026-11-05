@@ -118,11 +118,11 @@ def check_figures(course):
         # Armenian -- the participant-facing material is written in it
         (r"Ութ շաբաթ", "ութ շաբաթ (eight weeks)"),
         (r"ութ շաբաթ", "ութ շաբաթ (eight weeks)"),
-        (r"մեկ նիստը՝ \*\*2 ժամ\*\*", "2 ժամ (two-hour sessions)"),
+        (r"մեկ դասաժամը՝ \*\*2 ժամ\*\*", "2 ժամ (two-hour sessions)"),
         (r"Դասընթացում 16-ն է", "16 sessions, in the glossary"),
         (r"քսանչորս օր", "քսանչորս օր (twenty-four days)"),
         (r"Ընդմիջումից հետո", "'after the break' — no agenda has a break block at 75 min"),
-        (r"Այս նիստի առաջին կեսին", "'in the first half of this session' — from the 120-minute pairing"),
+        (r"Այս դասաժամի առաջին կեսին", "'in the first half of this session' — from the 120-minute pairing"),
         (r"\bԵրեկ\b", "Երեկ (yesterday)"),
         (r"\bերեկ\b", "երեկ (yesterday)"),
         (r"\bվաղվանից\b", "վաղվանից (from tomorrow)"),
