@@ -204,7 +204,7 @@ replace them, under the decision rule in `RATIONALE.md` §5a. Whatever their con
 rules hold: the result is the **share of tasks done**, and **no help is given during a
 sitting**.
 
-A **pretest** before session 1 (`pretest/`, on Google Colab) is the before-measurement: 18 tasks within the midpoint's scope (topics 1–13), the share done, nobody filtered on it. The midpoint re-sits the same tasks, so each participant's progress is read task by task. Marking: `pretest/README.md`.
+A **pretest** before session 1 (`pretest/`, on Google Colab) is the before-measurement: 18 tasks within the midpoint's scope (topics 1–13), the share done, nobody filtered on it. The **midpoint** (`midpoint/`, on Google Colab, session 11, 60 min) is a new, practical test: 22 write-the-code tasks over topics 3–10, 2–4 per topic from simple to harder, no output-guessing and no logic puzzles, marked strictly. Marking: `pretest/README.md`, `midpoint/README.md`.
 
 Until then, watch the signals the sessions already give you: can each participant run a
 cell on their own in session 1; do they write a loop rather than one block per student

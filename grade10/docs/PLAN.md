@@ -592,7 +592,14 @@ Rules any replacement keeps:
 untaught material on purpose: it is the before-measurement, sat before session 1 on
 Google Colab. Part A needs no programming, Part B reads code and predicts its output,
 Part C writes code; B and C cover only topics 1–13, the scope of the midpoint after session
-10, which re-sits the same tasks so progress is read task by task. Same scoring, no help.
+10. Same scoring, no help.
+
+**The midpoint** (`midpoint/`, built from `src/midpoint.py`) is sat in session 11 on Google
+Colab, 60 minutes. It is not a re-sit of the pretest: it is practical only — 22 tasks, each
+one *write the code*, grouped by topic (3–10), 2–4 per topic from simple to harder. No
+predicting output, no questions, no logic puzzles; printing and comments are not tested on
+their own. The expected output is shown only where the format is the task. Marking is
+strict: the result must be right and produced by code (`midpoint/README.md`).
 
 ## 8. Code style for this audience
 

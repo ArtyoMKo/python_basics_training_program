@@ -23,6 +23,10 @@ them directly.
    tasks** and each participant's change is read task by task. Never hand back marked
    copies or answers, or the re-sit measures memory instead.
 
+> **Changed 2 Dec 2026:** the midpoint is **not** a re-sit. It is a separate, practical-only
+> test (`midpoint/`). The pretest stays the baseline; its Part C writing tasks are the closest
+> comparison with the midpoint.
+
 ## Why three parts
 
 The participants are teachers with no programming background. A test of writing code
@@ -35,7 +39,6 @@ per person. So the tasks run from what anyone can do to what the course will tea
 | B — read code, predict output | 4–9 | reasoning only | who already has an intuition for code. **The main per-person signal before the course** |
 | C — write code | 10–18 | Python | expected near zero for non-programmers; flags anyone who has coded before |
 
-At the midpoint, expect A to stay full, B to rise first and C to show the most change.
 Record the three part shares, not only the total: two participants at 22% overall (4 of 18) can be
 3/3 + 1/6 + 0/9 or 0/3 + 4/6 + 0/9, and they need different help in session 1.
 
@@ -73,4 +76,4 @@ to the score: it explains a high Part C result.
 ## What to record
 
 Per participant: done / not done for each of the 18 tasks, the share done for A, B, C and
-overall, and the experience answer. Keep it — the midpoint fills the same columns.
+overall, and the experience answer. Keep it as the baseline.
